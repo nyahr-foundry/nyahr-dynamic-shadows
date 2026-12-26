@@ -1,0 +1,114 @@
+{
+  "NYAHR_DS": {
+    "Controls": {
+      "OpenPanel": "动态光影控制面板",
+      "ToggleShadows": "开关动态投影"
+    },
+    "Quality": {
+      "Off": "关闭（0 盏主光）",
+      "Low": "低（1 盏主光，静态）",
+      "Medium": "中（2 盏主光，含直线光）",
+      "High": "高（3 盏主光，含动态源）"
+    },
+    "Temp": {
+      "Daylight": "日光",
+      "Noon": "正午",
+      "GoldenHour": "黄昏暖光",
+      "Moonlight": "冷月光",
+      "Overcast": "阴天灰蓝",
+      "AmberLamp": "琥珀暖灯"
+    },
+    "Settings": {
+      "Enabled": {
+        "Name": "启用动态投影",
+        "Hint": "在本客户端开关场景 Token 的合批动态投影渲染。"
+      },
+      "QualityTier": {
+        "Name": "投影画质档位",
+        "Hint": "控制 Top-K 主光源数量（0-3 盏）、直线光及动态 Ticker 开关。"
+      },
+      "ShadowOpacity": {
+        "Name": "投影不透明度",
+        "Hint": "动态投影的全局深浅倍率（0.0 至 1.0）。"
+      },
+      "SkipVehicles": {
+        "Name": "跳过载具自绘车影",
+        "Hint": "当 nyahr-vehicles-mechs 已为载具绘制自带阴影时跳过叠加投影。"
+      },
+      "EnablePointLights": {
+        "Name": "点光源投影",
+        "Hint": "从 Foundry 画布点光源计算并投射动态阴影。"
+      },
+      "EnableLinearLights": {
+        "Name": "直线光源投影",
+        "Hint": "检测到 nyahr-linear-lights 时读取直线光束并计算法向投影。"
+      },
+      "EnableSunlight": {
+        "Name": "全局方向光投影",
+        "Hint": "渲染场景级太阳光/月光方向投影。"
+      },
+      "MaxShadowLength": {
+        "Name": "最大投影长度（格）",
+        "Hint": "硬性截断上限，防止低仰角或远处光源拉出过长投影。"
+      },
+      "SoftnessScale": {
+        "Name": "阴影软化倍率",
+        "Hint": "调节多粒子投影的半影横向扩散与边缘柔和度。"
+      },
+      "ParticleDensity": {
+        "Name": "投影粒子密度",
+        "Hint": "调节每条阴影的本影与半影多粒子分段倍率（0.5x 至 1.5x）。"
+      },
+      "MosaicBias": {
+        "Name": "复古像素阶梯偏移",
+        "Hint": "0 为高清 128x128 平滑渐变（LINEAR）；达到 0.5 及以上时切回复古像素颗粒（NEAREST）。"
+      },
+      "AllowCrossLevel": {
+        "Name": "允许跨楼层投影",
+        "Hint": "关闭（推荐）时仅在当前激活楼层内进行光照与投影计算。"
+      },
+      "SunlightDefault": {
+        "Name": "新场景默认启用太阳光",
+        "Hint": "对尚未配置独立方向光旗标的场景默认开启全局方向光。"
+      },
+      "Menu": {
+        "Name": "高级光影设置",
+        "Label": "打开分组设置面板",
+        "Hint": "配置光源种类、粒子密度、投影截断、半影柔化及多楼层隔离规则。"
+      }
+    },
+    "SettingsPanel": {
+      "Title": "动态光影设置",
+      "Subtitle": "按功能分组的光源、画质档位与多楼层规则配置。",
+      "TabCore": "核心与画质",
+      "TabSources": "光源与投影",
+      "TabWorld": "世界规则",
+      "SecCore": "基础开关",
+      "SecSources": "参与计算的光源",
+      "SecProjection": "投影几何调校",
+      "SecWorld": "GM 世界级规则",
+      "ResetTab": "重置当前页",
+      "ResetAll": "重置全部"
+    },
+    "Panel": {
+      "Title": "动态光影",
+      "Heading": "动态光影控制台",
+      "ClientSection": "客户端渲染",
+      "SunlightSection": "场景全局方向光",
+      "SunEnable": "启用太阳/月光",
+      "SunPreset": "色温预设",
+      "Azimuth": "方位角",
+      "Elevation": "仰角",
+      "Intensity": "强度",
+      "GmOnlyHint": "场景全局方向光仅可由 GM 调整。",
+      "StatShadows": "活动投影",
+      "StatParticles": "合批粒子",
+      "StatTickers": "Ticker",
+      "StatSkippedVehicles": "跳过载具",
+      "StatSkippedHidden": "跳过隐藏",
+      "OpenSettings": "高级设置",
+      "Refresh": "立即重算",
+      "Close": "关闭"
+    }
+  }
+}

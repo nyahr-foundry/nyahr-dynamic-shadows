@@ -1,0 +1,114 @@
+{
+  "NYAHR_DS": {
+    "Controls": {
+      "OpenPanel": "Dynamic Shadows Control Panel",
+      "ToggleShadows": "Toggle Dynamic Shadows"
+    },
+    "Quality": {
+      "Off": "Off (0 lights)",
+      "Low": "Low (1 light, static)",
+      "Medium": "Medium (2 lights, linear)",
+      "High": "High (3 lights, dynamic)"
+    },
+    "Temp": {
+      "Daylight": "Daylight",
+      "Noon": "High Noon",
+      "GoldenHour": "Warm Dusk",
+      "Moonlight": "Moonlight",
+      "Overcast": "Overcast Slate",
+      "AmberLamp": "Warm Amber"
+    },
+    "Settings": {
+      "Enabled": {
+        "Name": "Enable Dynamic Shadows",
+        "Hint": "Toggle batched dynamic cast shadows for scene tokens on this client."
+      },
+      "QualityTier": {
+        "Name": "Shadow Quality Tier",
+        "Hint": "Controls Top-K light count (0-3), linear lights, and dynamic animation ticker."
+      },
+      "ShadowOpacity": {
+        "Name": "Shadow Opacity",
+        "Hint": "Global multiplier for rendered shadow darkness (0.0 to 1.0)."
+      },
+      "SkipVehicles": {
+        "Name": "Skip Vehicle Self-Shadows",
+        "Hint": "Skip dynamic shadows on nyahr-vehicles-mechs tokens that render built-in vehicle shadows."
+      },
+      "EnablePointLights": {
+        "Name": "Point Light Shadows",
+        "Hint": "Project shadows from Foundry canvas point light sources."
+      },
+      "EnableLinearLights": {
+        "Name": "Linear Light Shadows",
+        "Hint": "Project shadows from nyahr-linear-lights laser and beam segments when installed."
+      },
+      "EnableSunlight": {
+        "Name": "Global Sunlight Shadows",
+        "Hint": "Render scene-level directional sunlight or moonlight cast shadows."
+      },
+      "MaxShadowLength": {
+        "Name": "Max Shadow Length (Grid Units)",
+        "Hint": "Hard truncation limit for cast shadows to prevent overly long projections."
+      },
+      "SoftnessScale": {
+        "Name": "Shadow Softness Scale",
+        "Hint": "Adjusts penumbra spread and edge softness for multi-particle cast shadows."
+      },
+      "ParticleDensity": {
+        "Name": "Shadow Particle Density",
+        "Hint": "Multiplier for umbra and penumbra particle slice count per shadow (0.5x to 1.5x)."
+      },
+      "MosaicBias": {
+        "Name": "Retro Pixel Step Bias",
+        "Hint": "0 uses smooth 128x128 LINEAR gradients; values >= 0.5 switch to crisp retro NEAREST banding."
+      },
+      "AllowCrossLevel": {
+        "Name": "Allow Cross-Level Casting",
+        "Hint": "When disabled (recommended), lights and tokens only interact within the active level."
+      },
+      "SunlightDefault": {
+        "Name": "Default Sunlight on New Scenes",
+        "Hint": "Enable directional sunlight automatically on scenes without custom shadow flags."
+      },
+      "Menu": {
+        "Name": "Advanced Shadow Settings",
+        "Label": "Open Settings Panel",
+        "Hint": "Configure light sources, particle density, length truncation, softness, and multi-level rules."
+      }
+    },
+    "SettingsPanel": {
+      "Title": "Dynamic Shadows Settings",
+      "Subtitle": "Grouped lighting, projection quality, and multi-level options.",
+      "TabCore": "Core & Quality",
+      "TabSources": "Light Sources",
+      "TabWorld": "World Rules",
+      "SecCore": "General Switches",
+      "SecSources": "Active Contributors",
+      "SecProjection": "Projection Tuning",
+      "SecWorld": "GM World Settings",
+      "ResetTab": "Reset Tab",
+      "ResetAll": "Reset All"
+    },
+    "Panel": {
+      "Title": "Dynamic Shadows",
+      "Heading": "Dynamic Shadow Control",
+      "ClientSection": "Client Rendering",
+      "SunlightSection": "Scene Directional Light",
+      "SunEnable": "Enable Sun / Moon Light",
+      "SunPreset": "Color Temperature",
+      "Azimuth": "Azimuth",
+      "Elevation": "Elevation",
+      "Intensity": "Intensity",
+      "GmOnlyHint": "Scene directional light is managed by the GM.",
+      "StatShadows": "Shadows",
+      "StatParticles": "Particles",
+      "StatTickers": "Tickers",
+      "StatSkippedVehicles": "Vehicles",
+      "StatSkippedHidden": "Hidden",
+      "OpenSettings": "Advanced Settings",
+      "Refresh": "Refresh",
+      "Close": "Close"
+    }
+  }
+}

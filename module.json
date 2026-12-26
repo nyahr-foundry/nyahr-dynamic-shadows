@@ -1,0 +1,141 @@
+{
+  "id": "nyahr-dynamic-shadows",
+  "title": "NYAHR Dynamic Shadows",
+  "description": "High-definition multi-particle dynamic shadow casting for Foundry VTT v13/v14 and PF2e/SF2e. Features procedural 128x128 soft-edge shadow textures, Contact AO and umbra/penumbra expansion, Top-K point light pruning with live preview sync, linear light shadow casting, scene directional sunlight, elevation and wall-height clipping, single-container 1-draw-call batching, 0.00 ms static idle overhead, and strict player anti-spoiler protection.",
+  "version": "1.1.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14.371",
+    "maximum": "14"
+  },
+  "authors": [
+    {
+      "name": "NYAHR Foundry Team",
+      "url": "https://github.com/nyahr-foundry"
+    }
+  ],
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "styles": [
+    "styles/dynamic-shadows.css"
+  ],
+  "languages": [
+    {
+      "lang": "zh-Hans",
+      "name": "简体中文",
+      "path": "lang/zh-Hans.json"
+    },
+    {
+      "lang": "zh-CN",
+      "name": "简体中文",
+      "path": "lang/zh-CN.json"
+    },
+    {
+      "lang": "cn",
+      "name": "简体中文",
+      "path": "lang/cn.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "socket": true,
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf2e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "8.0.0",
+          "verified": "8.7.2"
+        }
+      },
+      {
+        "id": "sf2e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "0.1.0"
+        }
+      }
+    ],
+    "optional": [
+      {
+        "id": "nyahr-hub",
+        "type": "module"
+      },
+      {
+        "id": "nyahr-linear-lights",
+        "type": "module"
+      }
+    ]
+  },
+  "flags": {
+    "nyahrHub": {
+      "category": "terrain-map",
+      "shortName": "Dynamic Shadows",
+      "icon": "fa-solid fa-sun",
+      "accent": "#e0a43b",
+      "edition": "public",
+      "actions": [
+        {
+          "id": "open-panel",
+          "label": "Open Shadow Panel",
+          "enLabel": "Open Shadow Panel",
+          "apiMethod": "openPanel",
+          "icon": "fa-solid fa-sun",
+          "gmOnly": false
+        },
+        {
+          "id": "toggle-shadows",
+          "label": "Toggle Dynamic Shadows",
+          "enLabel": "Toggle Dynamic Shadows",
+          "apiMethod": "toggleShadows",
+          "icon": "fa-solid fa-circle-half-stroke",
+          "gmOnly": false
+        },
+        {
+          "id": "refresh-shadows",
+          "label": "Refresh Scene Shadows",
+          "enLabel": "Refresh Scene Shadows",
+          "apiMethod": "refresh",
+          "icon": "fa-solid fa-rotate",
+          "gmOnly": false
+        }
+      ],
+      "qualitySettings": [
+        {
+          "key": "qualityTier",
+          "off": "off",
+          "low": "low",
+          "balanced": "medium",
+          "medium": "medium",
+          "high": "high",
+          "scope": "client"
+        },
+        {
+          "key": "enabled",
+          "off": false,
+          "low": true,
+          "balanced": true,
+          "medium": true,
+          "high": true,
+          "scope": "client"
+        }
+      ],
+      "sceneControlToolNames": [
+        "nyahr-ds-open-panel",
+        "nyahr-ds-toggle-shadows"
+      ]
+    }
+  },
+  "url": "https://github.com/nyahr-foundry/nyahr-dynamic-shadows",
+  "manifest": "https://github.com/nyahr-foundry/nyahr-dynamic-shadows/releases/latest/download/module.json",
+  "download": "https://github.com/nyahr-foundry/nyahr-dynamic-shadows/releases/download/v1.1.0/module.zip",
+  "bugs": "https://github.com/nyahr-foundry/nyahr-dynamic-shadows/issues",
+  "readme": "https://github.com/nyahr-foundry/nyahr-dynamic-shadows#readme",
+  "license": "https://github.com/nyahr-foundry/nyahr-dynamic-shadows/blob/main/LICENSE",
+  "changelog": "https://github.com/nyahr-foundry/nyahr-dynamic-shadows/releases"
+}
